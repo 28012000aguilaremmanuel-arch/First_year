@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Menú </title>
+<style>
+  
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(ellipse at top, #0b0c27 0%, #000000 100%);
+    color: #fff;
+    padding: 20px;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Fondo de estrellas */
+  .stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+  }
+
+  .stars div {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    background: white;
+    opacity: 0.8;
+    animation: twinkle 2s infinite alternate;
+  }
+
+  @keyframes twinkle {
+    0% { opacity: 0.2; }
+    50% { opacity: 0.8; }
+    100% { opacity: 0.2; }
+  }
+
+ 
+  h3 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2rem;
+    color: #6a11cb;
+    text-shadow: 0 0 10px #6a11cb, 0 0 20px #2575fc, 0 0 30px #6a11cb;
+    position: relative;
+    z-index: 1;
+  }
+
+  hr {
+    border: 0;
+    height: 1px;
+    background-color: rgba(255,255,255,0.2);
+    margin: 15px 0;
+    position: relative;
+    z-index: 1;
+  }
+
+ 
+  a {
+    display: block;
+    text-decoration: none;
+    color: #ccc;
+    padding: 12px 10px;
+    border-radius: 8px;
+    margin: 5px 0;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+    background: rgba(26, 26, 46, 0.2);
+  }
+
+  /* Indicador lateral animado */
+  a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 5px;
+    background: #6a11cb;
+    border-radius: 4px 0 0 4px;
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
+  }
+
+  a:hover::before {
+    transform: scaleY(1);
+  }
+
+  /* Hover con resplandor */
+  a:hover {
+    color: #fff;
+    background: rgba(106, 17, 203, 0.3);
+    text-shadow: 0 0 8px #6a11cb, 0 0 15px #2575fc, 0 0 20px #6a11cb;
+  }
+
+  a.active {
+    color: #fff;
+    background: rgba(106,17,203,0.4);
+    text-shadow: 0 0 10px #6a11cb, 0 0 20px #2575fc, 0 0 30px #6a11cb;
+  }
+</style>
+</head>
+<body>
+
+<div class="stars">
+  <div style="top:10%; left:5%;"></div>
+  <div style="top:20%; left:25%;"></div>
+  <div style="top:30%; left:45%;"></div>
+  <div style="top:50%; left:60%;"></div>
+  <div style="top:70%; left:80%;"></div>
+  <div style="top:15%; left:75%;"></div>
+  <div style="top:85%; left:30%;"></div>
+  <div style="top:40%; left:15%;"></div>
+  <div style="top:60%; left:50%;"></div>
+  <div style="top:75%; left:10%;"></div>
+</div>
+<h3>Capítulos</h3>
+<a href="Agosto.html" target="contenido">Capítulo 1</a>
+<a href="Septiembre.html" target="contenido">Capítulo 2</a>
+<a href="Octubre.html" target="contenido">Capítulo 3</a>
+<a href="" target="contenido">Capítulo 4</a>
+<a href="" target="contenido">Capítulo 5</a>
+<a href="" target="contenido">Capítulo 6</a>
+<a href="" target="contenido">Capítulo 7</a>
+<a href="" target="contenido">Capítulo 8</a>
+<a href="" target="contenido">Capítulo 9</a>
+<a href="" target="contenido">Capítulo 10</a>
+<a href="" target="contenido">Capítulo 11</a>
+<a href="" target="contenido">Capítulo 12</a>
+<hr>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Octubre</title>
+  <style>
+    body {
+  
+      background: linear-gradient(135deg, #9b0909, #d75151,#e2aaaa);
+      font-family: 'Times New Roman', Arial, Helvetica, sans-serif;
+      color: white; 
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      background-color: transparent;
+      color: white;
+      padding: 20px 0;
+      
+    }
+
+    h1.titulo {
+      font-size: 2em;
+      transition: transform 0.3s, color 0.3s;
+    }
+    h1.titulo:hover {
+      transform: scale(1.2);
+      color: #f5a3bf;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgb(255, 105, 105);
+    }
+
+    .imagen {
+      width: 350px;
+      border-radius: 10px;
+      float: left;
+      margin-right: 20px;
+      box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .imagen:hover {
+      transform: scale(1.05) rotate(-3deg);
+      box-shadow: 0 0 30px rgb(250, 129, 129);
+    }
+
+    p {
+      font-size: 1.1em;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: transparent;
+      color: white;
+      padding: 10px;
+      font-style: italic;
+      position: relative;
+    }
+    footer::after {
+      content: "Te Amo";
+      display: inline-block;
+      animation: latido 1.5s infinite;
+    }
+
+    @keyframes latido {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+
+    .Last-Updated {
+      text-align: center;
+      font-style: italic;
+      margin-top: 20px;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="titulo"><i>Aprendemos a Amarnos</i></h1>
+  </header>
+
+  <main>
+    <section class="historia">
+      <img src="snoppy3.jpeg" alt="Snoppy" class="imagen">
+      <p>
+        En este mes todo empezo super bonito, un mes mas siendo pareja, una bonita combinacion, no sabiamos 
+        que no todo podia ser color de rosas. En este mes pasaron muchas cosas que nos hicieron darnos cuenta que las cosas
+        no siempre seran iguales, pero mas cuenta nos dimos, en que ningnuno de los dos se iba a dar por vencido, asi fue que
+        empezaron las peleas, y mi grande necesidad de saber que todo esta bien, el constante cambio, y mi presion por decirte 
+        que debiamos cambiar fue un detonante a las peleas que tuvimos, llegamos a escalar mucho, pero siempre se buscaba la 
+        manera de que estuvieramos juntos
+      </p>
+      <p>
+        Esas veces que no me aguantabas, y tengo que admitir que habian veces que no queria hablar de lo enojado que estaba,
+        al final nunca supe, ni tuve la necesidad de lidiar con alguien cuando me enojaba, pero contigo si, preferia hablar enojado
+        que dejarte ir y tener que pensar que pude haber hecho algo diferente, decidi cambiar, por ti, y por que en verdad me aferre
+        a estar contigo y a tu amor
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <h2 style="text-align: center;"><i>Tercer Mes</i></h2>
+  </footer>
+
+  <p class="Last-Updated">Última Actualización: 26 de Octubre de 2025</p>
+</body>
+</html>
